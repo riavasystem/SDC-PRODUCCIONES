@@ -1,0 +1,66 @@
+{
+  "brand": {
+    "name": "SDC Producciones",
+    "logoLight": "/assets/img/logo1.png",
+    "logoDark": "/assets/img/logo2.png",
+    "claim": "Producción integral de eventos"
+  },
+  "hero": {
+    "eyebrow": "Productora de eventos · Audiovisual · En vivo",
+    "title": "Creamos experiencias que el público nunca olvida",
+    "subtitle": "Producción integral de eventos corporativos, escenarios, pantallas LED, iluminación, sonido y transmisión en vivo. De la idea al aplauso final.",
+    "video": "/assets/video/principal.mp4",
+    "poster": "/assets/img/hero-poster.jpg",
+    "ctaPrimary": { "label": "Cotiza tu evento", "href": "#contacto" },
+    "ctaSecondary": { "label": "Ver proyectos", "href": "#proyectos" }
+  },
+  "about": {
+    "title": "Convertimos objetivos de negocio en momentos memorables",
+    "description": "En SDC Producciones diseñamos, producimos y operamos eventos de principio a fin. Unimos creatividad, ingeniería de escenario y tecnología audiovisual de última generación para que tu marca brille frente a la audiencia correcta.",
+    "metrics": [
+      { "label": "Eventos producidos", "value": 480, "suffix": "+" },
+      { "label": "Clientes corporativos", "value": 120, "suffix": "+" },
+      { "label": "Asistentes impactados", "value": 250, "suffix": "K+" },
+      { "label": "Años de experiencia", "value": 12, "suffix": "" }
+    ]
+  },
+  "services": [
+    { "title": "Producción de eventos", "description": "Planificación, dirección creativa y ejecución integral de eventos corporativos, lanzamientos y convenciones.", "icon": "stage", "slug": "produccion-de-eventos" },
+    { "title": "Escenarios y montaje", "description": "Diseño estructural, truss, tarimas y montajes a medida con estándares de seguridad certificados.", "icon": "structure", "slug": "escenarios-montaje" },
+    { "title": "Pantallas LED", "description": "Pantallas gigantes de alta resolución para impacto visual total en interiores y exteriores.", "icon": "screen", "slug": "pantallas-led" },
+    { "title": "Iluminación profesional", "description": "Diseño de iluminación cinematográfica, robótica y ambiental que transforma cualquier espacio.", "icon": "light", "slug": "iluminacion" },
+    { "title": "Sonido profesional", "description": "Sistemas de audio line-array de alta fidelidad con cobertura precisa para cada recinto.", "icon": "sound", "slug": "sonido" },
+    { "title": "Transmisión en vivo", "description": "Streaming multicámara y producción broadcast para llegar a audiencias presenciales e híbridas.", "icon": "stream", "slug": "transmision-en-vivo" }
+  ],
+  "differentiators": [
+    { "title": "Llave en mano", "description": "Un solo equipo responsable de absolutamente todo el evento." },
+    { "title": "Tecnología propia", "description": "Inventario de equipos de última generación, sin tercerizar lo crítico." },
+    { "title": "Equipo senior", "description": "Directores y técnicos con experiencia en eventos de gran escala." },
+    { "title": "Cero imprevistos", "description": "Planes de contingencia y redundancia en cada punto crítico." }
+  ],
+  "testimonials": [
+    { "quote": "SDC convirtió nuestra convención anual en una experiencia de otro nivel. Impecables en cada detalle.", "name": "María Fernanda Ríos", "role": "Directora de Marketing, Corporación Andes" },
+    { "quote": "Profesionalismo total. La pantalla LED y la iluminación dejaron a todos los invitados sin palabras.", "name": "Carlos Méndez", "role": "Gerente General, Grupo Vértice" },
+    { "quote": "Confianza absoluta. Entregaron un evento híbrido perfecto, sin un solo fallo técnico.", "name": "Lucía Paredes", "role": "Head of Events, TechLatam" },
+    { "quote": "El montaje de escenario fue espectacular. Llegaron, lo armaron todo en tiempo récord y el resultado superó todas las expectativas.", "name": "Andrés Villanueva", "role": "Coordinador de Eventos, Cámara de Comercio Regional" },
+    { "quote": "La calidad de sonido e iluminación hizo que nuestro lanzamiento de producto pareciera una producción de primer nivel internacional. Repito sin dudarlo.", "name": "Valentina Soto", "role": "Brand Manager, InnovaGroup" },
+    { "quote": "Trabajar con SDC es trabajar en calma. Saben exactamente qué hacer en cada momento y tienen respuesta para todo. El streaming salió perfecto.", "name": "Roberto Espinoza", "role": "Director de Comunicaciones, Fundación Progreso" }
+  ],
+  "contact": {
+    "email": "gerencia@sdcproducciones.cl",
+    "servicesList": [
+      "Producción de eventos",
+      "Escenarios y montaje",
+      "Pantallas LED",
+      "Iluminación profesional",
+      "Sonido profesional",
+      "Transmisión en vivo",
+      "Otro / Asesoría"
+    ]
+  },
+  "social": {
+    "whatsapp": "56944758260",
+    "instagram": "https://www.instagram.com/sdcproduccioneschile/",
+    "facebook": "https://www.facebook.com/mauricio.rodriguez.444192"
+  }
+}

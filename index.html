@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0B0B0F" />
+
+  <!-- ===== SEO PRINCIPAL ===== -->
+  <title>SDC Producciones | Producción Integral de Eventos Corporativos y Audiovisual</title>
+  <meta name="description" content="Resolvemos desafíos técnicos, diseñamos soluciones audiovisuales y transformamos ideas en experiencias memorables. Pantallas LED, audio, iluminación, streaming, CCTV y producción integral de eventos en Chile." />
+  <meta name="keywords" content="producción de eventos, eventos corporativos, pantallas LED, iluminación profesional, sonido, escenarios, productora audiovisual" />
+  <meta name="author" content="SDC Producciones" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.sdcproducciones.com/" />
+
+  <!-- ===== OPEN GRAPH ===== -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="SDC Producciones" />
+  <meta property="og:title" content="SDC Producciones | Producción Integral de Eventos" />
+  <meta property="og:description" content="No alquilamos equipos. Resolvemos desafíos técnicos y transformamos ideas en experiencias memorables." />
+  <meta property="og:image" content="https://www.sdcproducciones.com/assets/img/hero-poster.jpg" />
+  <meta property="og:url" content="https://www.sdcproducciones.com/" />
+  <meta property="og:locale" content="es_ES" />
+
+  <!-- ===== TWITTER CARDS ===== -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="SDC Producciones | Producción Integral de Eventos" />
+  <meta name="twitter:description" content="No alquilamos equipos. Resolvemos desafíos técnicos y transformamos ideas en experiencias memorables." />
+  <meta name="twitter:image" content="https://www.sdcproducciones.com/assets/img/hero-poster.jpg" />
+
+  <!-- ===== ICONS ===== -->
+  <link rel="icon" type="image/png" href="/assets/img/favicon.png" />
+  <link rel="apple-touch-icon" href="/assets/img/favicon.png" />
+
+  <!-- ===== PERFORMANCE: preload crítico ===== -->
+  <link rel="preload" as="image" href="/assets/img/hero-poster.jpg" fetchpriority="high" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" /></noscript>
+
+  <link rel="stylesheet" href="/styles/styles.css" />
+
+  <!-- ===== STRUCTURED DATA (SEO) ===== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "SDC Producciones",
+    "description": "Producción integral de eventos corporativos: pantallas LED, sonido profesional, iluminación, escenarios, CCTV y transmisión en vivo en Chile.",
+    "url": "https://www.sdcproducciones.com",
+    "logo": "https://www.sdcproducciones.com/assets/img/logo2.png",
+    "image": "https://www.sdcproducciones.com/assets/img/hero-poster.jpg",
+    "telephone": "+56944758260",
+    "email": "gerencia@sdcproducciones.cl",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "CL",
+      "addressRegion": "Región Metropolitana",
+      "addressLocality": "Santiago"
+    },
+    "areaServed": "Chile",
+    "priceRange": "$$",
+    "sameAs": [
+      "https://instagram.com/sdcproducciones",
+      "https://facebook.com/sdcproducciones"
+    ],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Servicios de producción de eventos",
+      "itemListElement": [
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Producción de Eventos Corporativos" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Pantallas LED" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sonido Profesional" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Iluminación Profesional" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Escenarios y Montaje" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "CCTV y Seguridad" } }
+      ]
+    }
+  }
+  </script>
+  <style>
+    #testimonios { scroll-margin-top: calc(var(--nav-h) + 16px); }
+    .section__head--testi {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 40px;
+      flex-wrap: wrap;
+      max-width: none;
+      width: 100%;
+    }
+    .section__head--testi .section__head-text { flex: 1 1 420px; }
+    .home-testi-videos {
+      display: flex;
+      gap: 16px;
+      flex-shrink: 0;
+    }
+    .home-testi-video__item {
+      width: 190px;
+      border-radius: 16px;
+      overflow: hidden;
+      background: #0B0B0F;
+      position: relative;
+      cursor: pointer;
+      border: none;
+      padding: 0;
+      transition: transform .25s ease;
+    }
+    .home-testi-video__item:hover { transform: scale(1.05); }
+    .home-testi-video__item video {
+      width: 100%;
+      display: block;
+      aspect-ratio: 9/16;
+      object-fit: cover;
+      pointer-events: none;
+    }
+    .home-testi-video__play {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(0,0,0,.25);
+    }
+    .home-testi-video__play svg { width: 38px; height: 38px; }
+
+    /* ── Lightbox ── */
+    .video-lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 999;
+      display: none;
+      align-items: center;
+      justify-content: center;
+    }
+    .video-lightbox.is-open { display: flex; }
+    .video-lightbox__backdrop {
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,.85);
+      backdrop-filter: blur(4px);
+    }
+    .video-lightbox__content {
+      position: relative;
+      z-index: 1;
+      width: min(90vw, 420px);
+    }
+    .video-lightbox__content video {
+      width: 100%;
+      max-height: 86vh;
+      display: block;
+      aspect-ratio: 9/16;
+      object-fit: contain;
+      background: #000;
+      border-radius: 12px;
+    }
+    .video-lightbox__close {
+      position: absolute;
+      top: -44px;
+      right: 0;
+      background: none;
+      border: none;
+      color: #fff;
+      font-size: 1.6rem;
+      cursor: pointer;
+      line-height: 1;
+      padding: 6px;
+    }
+    @media (max-width: 760px) {
+      .section__head--testi { flex-direction: column; align-items: flex-start; }
+      .home-testi-videos { align-self: flex-start; margin-top: 24px; }
+      .home-testi-video__item { width: 130px; }
+    }
+  </style>
+
+</head>
+<body>
+
+<a class="skip-link" href="#main">Saltar al contenido</a>
+
+<!-- ============ NAVBAR ============ -->
+<header class="nav" id="nav" data-nav>
+  <div class="container nav__inner">
+    <a href="#hero" class="nav__brand" aria-label="SDC Producciones — Inicio">
+      <img src="/assets/img/logo2.png" alt="SDC Producciones" class="nav__logo nav__logo--dark" width="150" height="48" />
+      <img src="/assets/img/logo1.png" alt="SDC Producciones" class="nav__logo nav__logo--light" width="150" height="48" />
+    </a>
+
+    <nav class="nav__menu" id="navMenu" aria-label="Navegación principal">
+      <a href="#hero" class="nav__link">Inicio</a>
+      <div class="nav__dropdown">
+        <a href="#servicios" class="nav__link nav__link--has">Servicios
+          <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </a>
+        <div class="nav__submenu" role="menu">
+          <a href="/servicios/produccion-de-eventos.html" role="menuitem">Producción de eventos</a>
+          <a href="/servicios/escenarios-y-montaje.html" role="menuitem">Escenarios y montaje</a>
+          <a href="/servicios/pantallas-led.html" role="menuitem">Pantallas LED</a>
+          <a href="/servicios/iluminacion-profesional.html" role="menuitem">Iluminación profesional</a>
+          <a href="/servicios/sonido-profesional.html" role="menuitem">Sonido profesional</a>
+          <a href="/servicios/cctv-y-seguridad.html" role="menuitem">CCTV y seguridad</a>
+        </div>
+      </div>
+      <a href="#nosotros" class="nav__link">Nosotros</a>
+      <a href="#testimonios" class="nav__link">Testimonios</a>
+      <a href="#contacto" class="nav__cta">Cotizar</a>
+    </nav>
+
+    <button class="nav__burger" id="navBurger" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero__media">
+      <img src="/assets/img/hero-poster.jpg" alt="Evento corporativo producido por SDC Producciones con escenario, pantalla LED e iluminación" class="hero__fallback" id="heroFallback" width="2560" height="1440" />
+      <video class="hero__video" id="heroVideo" autoplay muted loop playsinline preload="none"
+        poster="/assets/img/hero-poster.jpg" aria-hidden="true">
+        <source src="/assets/video/principal.mp4" type="video/mp4" />
+      </video>
+      <div class="hero__overlay"></div>
+      <div class="hero__grid" aria-hidden="true"></div>
+    </div>
+
+    <div class="container hero__content">
+      <h1 class="sr-only">SDC Producciones — Producción integral de eventos corporativos y audiovisual</h1>
+      <p class="hero__msg reveal">Transformamos ideas en experiencias.</p>
+      <div class="hero__actions reveal" style="--d:.1s">
+        <a href="#contacto" class="btn btn--primary">Cotiza tu evento</a>
+        <a href="#contacto" class="btn btn--primary btn--led">Cotiza tu pantalla LED</a>
+        <a href="#servicios" class="btn btn--ghost">Conoce nuestros servicios</a>
+      </div>
+    </div>
+
+    <div class="hero__social" aria-label="Redes sociales">
+      <a href="https://www.instagram.com/sdcproduccioneschile/" target="_blank" rel="noopener" aria-label="Instagram SDC Producciones">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+        </svg>
+      </a>
+      <a href="https://www.facebook.com/mauricio.rodriguez.444192" target="_blank" rel="noopener" aria-label="Facebook SDC Producciones">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+        </svg>
+      </a>
+    </div>
+
+    <a href="#servicios" class="hero__scroll" aria-label="Desplázate hacia abajo">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ============ SERVICIOS ============ -->
+  <section class="section section--dark fr-section" id="servicios">
+    <div class="fr-wrap" id="frWrap" tabindex="0" role="region" aria-label="Carrusel de servicios">
+      <!-- Fondo ambiental A/B crossfade -->
+      <div class="fr-bg" id="frBgA" aria-hidden="true"></div>
+      <div class="fr-bg" id="frBgB" aria-hidden="true"></div>
+      <div class="fr-bg-overlay" aria-hidden="true"></div>
+
+      <!-- Cabecera superpuesta sobre el carrusel -->
+      <header class="fr-head container">
+        <p class="eyebrow reveal">Servicios</p>
+        <h2 class="reveal" style="--d:.06s">Todo lo que tu evento necesita,<br/>en un solo equipo</h2>
+      </header>
+
+      <!-- Stage 3D (JS inserta tarjetas aquí) -->
+      <div class="fr-stage" id="frStage"></div>
+
+      <!-- Degradados laterales -->
+      <div class="fr-fade fr-fade--left" aria-hidden="true"></div>
+      <div class="fr-fade fr-fade--right" aria-hidden="true"></div>
+
+      <!-- Pie: info + controles -->
+      <div class="fr-footer">
+        <div class="container fr-footer__inner">
+          <div class="fr-info" id="frInfo">
+            <span class="fr-meta" id="frMeta"></span>
+            <h3 class="fr-title" id="frTitle"></h3>
+            <p class="fr-desc" id="frDesc"></p>
+          </div>
+          <div class="fr-controls">
+            <div class="fr-controls__row">
+              <button class="fr-btn" id="frPrev" aria-label="Servicio anterior">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+              </button>
+              <span class="fr-counter" id="frCounter"></span>
+              <button class="fr-btn" id="frNext" aria-label="Servicio siguiente">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+              </button>
+            </div>
+            <a href="/servicios/produccion-de-eventos.html" class="fr-cta" id="frCta">
+              Conocer más
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CLIENTES ============ -->
+  <section class="section section--clients" aria-label="Clientes">
+    <div class="container">
+      <p class="clients__title reveal">Marcas que confían en SDC Producciones</p>
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <img src="/assets/img/clients/codelco.png" alt="Codelco" loading="lazy" />
+          <img src="/assets/img/clients/watts.png" alt="Watt's" loading="lazy" />
+          <img src="/assets/img/clients/mayorista10.png" alt="Mayorista 10" loading="lazy" />
+          <img src="/assets/img/clients/jumbo.png" alt="Jumbo" loading="lazy" />
+          <img src="/assets/img/clients/lo-prado.png" alt="Municipalidad de Lo Prado" loading="lazy" />
+          <img src="/assets/img/clients/soprole.png" alt="Soprole" loading="lazy" />
+          <img src="/assets/img/clients/okmarket.png" alt="OK Market" loading="lazy" />
+          <img src="/assets/img/clients/clinicaalemana.png" alt="Clínica Alemana" loading="lazy" />
+          <img src="/assets/img/clients/lacisterna.png" alt="La Cisterna" loading="lazy" />
+          <img src="/assets/img/clients/codelco.png" alt="Codelco" loading="lazy" />
+          <img src="/assets/img/clients/watts.png" alt="Watt's" loading="lazy" />
+          <img src="/assets/img/clients/mayorista10.png" alt="Mayorista 10" loading="lazy" />
+          <img src="/assets/img/clients/jumbo.png" alt="Jumbo" loading="lazy" />
+          <img src="/assets/img/clients/lo-prado.png" alt="Municipalidad de Lo Prado" loading="lazy" />
+          <img src="/assets/img/clients/soprole.png" alt="Soprole" loading="lazy" />
+          <img src="/assets/img/clients/okmarket.png" alt="OK Market" loading="lazy" />
+          <img src="/assets/img/clients/clinicaalemana.png" alt="Clínica Alemana" loading="lazy" />
+          <img src="/assets/img/clients/lacisterna.png" alt="La Cisterna" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ NOSOTROS ============ -->
+  <section class="section" id="nosotros">
+    <div class="container about">
+      <div class="about__text">
+        <p class="eyebrow reveal">Quiénes somos</p>
+        <h2 class="reveal" style="--d:.06s">No alquilamos equipos. Somos tu aliado para crear <span class="text-grad">experiencias memorables</span></h2>
+        <p class="lead reveal" style="--d:.12s">Resolvemos desafíos técnicos, diseñamos soluciones audiovisuales y transformamos ideas en experiencias memorables. No solo proporcionamos tecnología para eventos: diseñamos soluciones que permiten que cada presentación, lanzamiento, feria o evento funcione exactamente como fue imaginado.</p>
+        <ul class="about__list reveal" style="--d:.18s">
+          <li>Dirección creativa y producción técnica bajo un mismo techo</li>
+          <li>Equipos propios de última generación — sin tercerizar lo crítico</li>
+          <li>Aliados estratégicos desde la idea inicial hasta la ejecución del evento</li>
+        </ul>
+      </div>
+
+      <div class="metrics" id="metrics">
+        <div class="metric reveal"><span class="metric__num" data-count="485" data-suffix="+">0</span><span class="metric__label">Eventos producidos</span></div>
+        <div class="metric reveal" style="--d:.08s"><span class="metric__num" data-count="129" data-suffix="+">0</span><span class="metric__label">Clientes corporativos</span></div>
+        <div class="metric reveal" style="--d:.16s"><span class="metric__num" data-count="258" data-suffix="K+">0</span><span class="metric__label">Asistentes impactados</span></div>
+        <div class="metric reveal" style="--d:.24s"><span class="metric__num" data-count="14" data-suffix="+">0</span><span class="metric__label">Años de experiencia</span></div>
+      </div>
+    </div>
+
+    <div class="container mv">
+      <article class="mv__card reveal">
+        <div class="mv__icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/></svg>
+        </div>
+        <h3>Nuestra Misión</h3>
+        <p>Convertir cada desafío en una solución. Combinamos tecnología, experiencia y compromiso para transformar cualquier idea en un evento exitoso — porque no creemos en simplemente instalar equipos, creemos en resolver problemas antes de que aparezcan.</p>
+      </article>
+      <article class="mv__card reveal" style="--d:.1s">
+        <div class="mv__icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="12" r="2.8" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+        </div>
+        <h3>Nuestra Visión</h3>
+        <p>Ser la productora de eventos referente de la región, reconocida por transformar cada proyecto en una experiencia de alto impacto y por elevar el estándar de la industria audiovisual y del entretenimiento corporativo.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ MANIFESTO ============ -->
+  <section class="section section--dark manifesto" aria-label="Nuestra filosofía">
+    <div class="container">
+      <blockquote class="manifesto__statement reveal">
+        <span class="manifesto__hook">No alquilamos equipos.</span>
+        <span class="manifesto__body">Resolvemos problemas, creamos soluciones<br/>y transformamos ideas en experiencias que dejan huella.</span>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ============ DIFERENCIADORES ============ -->
+  <section class="section section--dark" id="diferenciadores">
+    <div class="container">
+      <header class="section__head">
+        <p class="eyebrow reveal">Por qué SDC</p>
+        <h2 class="reveal" style="--d:.06s">La diferencia está en el detalle</h2>
+      </header>
+      <div class="diffs">
+        <div class="diff reveal">
+          <span class="diff__no">01</span><h3>Llave en mano</h3><p>No instalamos equipos: diseñamos soluciones completas. Un solo aliado responsable de absolutamente todo tu evento.</p>
+        </div>
+        <div class="diff reveal" style="--d:.08s">
+          <span class="diff__no">02</span><h3>Tecnología propia</h3><p>Inventario de equipos de última generación, sin tercerizar lo crítico.</p>
+        </div>
+        <div class="diff reveal" style="--d:.16s">
+          <span class="diff__no">03</span><h3>Equipo senior</h3><p>Directores y técnicos con experiencia en eventos de gran escala.</p>
+        </div>
+        <div class="diff reveal" style="--d:.24s">
+          <span class="diff__no">04</span><h3>Cero imprevistos</h3><p>Creemos en resolver problemas antes de que aparezcan. Planes de contingencia y redundancia en cada punto crítico de tu evento.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIOS ============ -->
+  <section class="section" id="testimonios">
+    <div class="container">
+      <header class="section__head section__head--testi">
+        <div class="section__head-text">
+          <p class="eyebrow reveal">Testimonios</p>
+          <h2 class="reveal" style="--d:.06s">Descubra por qué empresas de distintos sectores nos eligen como su socio estratégico para alcanzar sus objetivos.</h2>
+        </div>
+        <div class="home-testi-videos reveal" style="--d:.08s">
+          <button type="button" class="home-testi-video__item" data-video-src="assets/testimonios/Testimonio1.mp4" aria-label="Reproducir testimonio en video 1">
+            <video preload="metadata" muted playsinline>
+              <source src="assets/testimonios/Testimonio1.mp4" type="video/mp4" />
+            </video>
+            <span class="home-testi-video__play" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg>
+            </span>
+          </button>
+          <button type="button" class="home-testi-video__item" data-video-src="assets/testimonios/Testimonio2.mp4" aria-label="Reproducir testimonio en video 2">
+            <video preload="metadata" muted playsinline>
+              <source src="assets/testimonios/Testimonio2.mp4" type="video/mp4" />
+            </video>
+            <span class="home-testi-video__play" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg>
+            </span>
+          </button>
+        </div>
+      </header>
+
+    </div><!-- /container -->
+
+    <div class="t3d-wrap reveal" style="--d:.1s">
+      <div class="t3d-stage">
+
+        <!-- Col 1: baja (T1, T3, T5) -->
+        <div class="t3d-col t3d-col--down" style="--dur:35s">
+          <div class="t3d-card"><div class="t3d-card__stars" aria-hidden="true">★★★★★</div><p class="t3d-card__quote">SDC convirtió nuestra convención anual en una experiencia de otro nivel. Impecables en cada detalle.</p><div class="t3d-card__author"><span class="t3d-card__avatar">MR</span><div><strong class="t3d-card__name">María Fernanda Ríos</strong><span class="t3d-card__role">Directora de Marketing, Corporación Andes</span></div></div></div>
+          <div class="t3d-card"><div class="t3d-card__stars" aria-hidden="true">★★★★★</div><p class="t3d-card__quote">Confianza absoluta. Entregaron un evento híbrido perfecto, sin un solo fallo técnico.</p><div class="t3d-card__author"><span class="t3d-card__avatar">LP</span><div><strong class="t3d-card__name">Lucía Paredes</strong><span class="t3d-card__role">Head of Events, TechLatam</span></div></div></div>
+          <div class="t3d-card"><div class="t3d-card__stars" aria-hidden="true">★★★★★</div><p class="t3d-card__quote">La calidad de sonido e iluminación hizo que nuestro lanzamiento pareciera una producción de primer nivel internacional. Repito sin dudarlo.</p><div class="t3d-card__author"><span class="t3d-card__avatar">VS</span><div><strong class="t3d-card__name">Valentina Soto</strong><span class="t3d-card__role">Brand Manager, InnovaGroup</span></div></div></div>
+          <div class="t3d-card t3d-clone" aria-hidden="true"><div class="t3d-card__stars" aria-hidden="true">★★★★★</div><p class="t3d-card__quote">SDC convirtió nuestra convención anual en una experiencia de otro nivel. Impecables en cada detalle.</p><div class="t3d-card__author"><span class="t3d-card__avatar">MR</span><div><strong class="t3d-card__name">María Fernanda Ríos</strong><span class="t3d-card__role">Directora de Marketing, Corporación Andes</span></div></div></div>
+          <div class="t3d-card t3d-clone" aria-hidden="true"><div class="t3d-card__stars" aria-hidden="true">★★★★★</div><p class="t3d-card__quote">Confianza absoluta. Entregaron un evento híbrido perfecto, sin un solo fallo técnico.</p><div class="t3d-card__author"><span class="t3d-card__avatar">LP</span><div><strong class="t3d-card__name">Lucía Paredes</strong><span class="t3d-card__role">Head of Events, TechLatam</span></div></div></div>
+          <div class="t3d-card t3d-clone" aria-hidden="true"><div class="t3d-card__stars" aria-hidden="true">★★★★★</div><p class="t3d-card__quote">La calidad de sonido e iluminación hizo que nuestro lanzamiento pareciera una producción de primer nivel internacional. Repito sin dudarlo.</p><div class="t3d-card__author"><span class="t3d-card__avatar">VS</span><div><strong class="t3d-card__name">Valentina Soto</strong><span class="t3d-card__role">Brand Manager, InnovaGroup</span></div></div></div>
+        </div>
+
+        <!-- Col 2: sube (T2, T4, T6) -->
+        <div class="t3d-col t3d-col--up" style="--dur:40s">
+          <div class="t3d-card"><div class="t3d-card__stars" aria-hidden="true">★★★★★</div><p class="t3d-card__quote">Profesionalismo total. La pantalla LED y la iluminación dejaron a todos los invitados sin palabras.</p><div class="t3d-card__author"><span class="t3d-card__avatar">CM</span><div><strong class="t3d-card__name">Carlos Méndez</strong><span class="t3d-card__role">Gerente General, Grupo Vértice</span></div></div></div>
+          <div class="t3d-card"><div class="t3d-card__stars" aria-hidden="true">★★★★★</div><p class="t3d-card__quote">El montaje de escenario fue espectacular. Lo armaron todo en tiempo récord y el resultado superó todas las expectativas.</p><div class="t3d-card__author"><span class="t3d-card__avatar">AV</span><div><strong class="t3d-card__name">Andrés Villanueva</strong><span class="t3d-card__role">Coordinador de Eventos, Cámara de Comercio Regional</span></div></div></div>
+          <div class="t3d-card"><div class="t3d-card__stars" aria-hidden="true">★★★★★</div><p class="t3d-card__quote">Trabajar con SDC es trabajar en calma. Saben exactamente qué hacer en cada momento y tienen respuesta para todo. El streaming salió perfecto.</p><div class="t3d-card__author"><span class="t3d-card__avatar">RE</span><div><strong class="t3d-card__name">Roberto Espinoza</strong><span class="t3d-card__role">Director de Comunicaciones, Fundación Progreso</span></div></div></div>
+          <div class="t3d-card t3d-clone" aria-hidden="true"><div class="t3d-card__stars" aria-hidden="true">★★★★★</div><p class="t3d-card__quote">Profesionalismo total. La pantalla LED y la iluminación dejaron a todos los invitados sin palabras.</p><div class="t3d-card__author"><span class="t3d-card__avatar">CM</span><div><strong class="t3d-card__name">Carlos Méndez</strong><span class="t3d-card__role">Gerente General, Grupo Vértice</span></div></div></div>
+          <div class="t3d-card t3d-clone" aria-hidden="true"><div class="t3d-card__stars" aria-hidden="true">★★★★★</div><p class="t3d-card__quote">El montaje de escenario fue espectacular. Lo armaron todo en tiempo récord y el resultado superó todas las expectativas.</p><div class="t3d-card__author"><span class="t3d-card__avatar">AV</span><div><strong class="t3d-card__name">Andrés Villanueva</strong><span class="t3d-card__role">Coordinador de Eventos, Cámara de Comercio Regional</span></div></div></div>
+          <div class="t3d-card t3d-clone" aria-hidden="true"><div class="t3d-card__stars" aria-hidden="true">★★★★★</div><p class="t3d-card__quote">Trabajar con SDC es trabajar en calma. Saben exactamente qué hacer en cada momento y tienen respuesta para todo. El streaming salió perfecto.</p><div class="t3d-card__author"><span class="t3d-card__avatar">RE</span><div><strong class="t3d-card__name">Roberto Espinoza</strong><span class="t3d-card__role">Director de Comunicaciones, Fundación Progreso</span></div></div></div>
+        </div>
+
+        <!-- Col 3: baja (T5, T1, T3) -->
+        <div class="t3d-col t3d-col--down" style="--dur:38s">
+          <div class="t3d-card"><div class="t3d-card__stars" aria-hidden="true">★★★★★</div><p class="t3d-card__quote">La calidad de sonido e iluminación hizo que nuestro lanzamiento pareciera una producción de primer nivel internacional. Repito sin dudarlo.</p><div class="t3d-card__author"><span class="t3d-card__avatar">VS</span><div><strong class="t3d-card__name">Valentina Soto</strong><span class="t3d-card__role">Brand Manager, InnovaGroup</span></div></div></div>
+          <div class="t3d-card"><div class="t3d-card__stars" aria-hidden="true">★★★★★</div><p class="t3d-card__quote">SDC convirtió nuestra convención anual en una experiencia de otro nivel. Impecables en cada detalle.</p><div class="t3d-card__author"><span class="t3d-card__avatar">MR</span><div><strong class="t3d-card__name">María Fernanda Ríos</strong><span class="t3d-card__role">Directora de Marketing, Corporación Andes</span></div></div></div>
+          <div class="t3d-card"><div class="t3d-card__stars" aria-hidden="true">★★★★★</div><p class="t3d-card__quote">Confianza absoluta. Entregaron un evento híbrido perfecto, sin un solo fallo técnico.</p><div class="t3d-card__author"><span class="t3d-card__avatar">LP</span><div><strong class="t3d-card__name">Lucía Paredes</strong><span class="t3d-card__role">Head of Events, TechLatam</span></div></div></div>
+          <div class="t3d-card t3d-clone" aria-hidden="true"><div class="t3d-card__stars" aria-hidden="true">★★★★★</div><p class="t3d-card__quote">La calidad de sonido e iluminación hizo que nuestro lanzamiento pareciera una producción de primer nivel internacional. Repito sin dudarlo.</p><div class="t3d-card__author"><span class="t3d-card__avatar">VS</span><div><strong class="t3d-card__name">Valentina Soto</strong><span class="t3d-card__role">Brand Manager, InnovaGroup</span></div></div></div>
+          <div class="t3d-card t3d-clone" aria-hidden="true"><div class="t3d-card__stars" aria-hidden="true">★★★★★</div><p class="t3d-card__quote">SDC convirtió nuestra convención anual en una experiencia de otro nivel. Impecables en cada detalle.</p><div class="t3d-card__author"><span class="t3d-card__avatar">MR</span><div><strong class="t3d-card__name">María Fernanda Ríos</strong><span class="t3d-card__role">Directora de Marketing, Corporación Andes</span></div></div></div>
+          <div class="t3d-card t3d-clone" aria-hidden="true"><div class="t3d-card__stars" aria-hidden="true">★★★★★</div><p class="t3d-card__quote">Confianza absoluta. Entregaron un evento híbrido perfecto, sin un solo fallo técnico.</p><div class="t3d-card__author"><span class="t3d-card__avatar">LP</span><div><strong class="t3d-card__name">Lucía Paredes</strong><span class="t3d-card__role">Head of Events, TechLatam</span></div></div></div>
+        </div>
+
+        <!-- Col 4: sube (T6, T2, T4) -->
+        <div class="t3d-col t3d-col--up" style="--dur:33s">
+          <div class="t3d-card"><div class="t3d-card__stars" aria-hidden="true">★★★★★</div><p class="t3d-card__quote">Trabajar con SDC es trabajar en calma. Saben exactamente qué hacer en cada momento y tienen respuesta para todo. El streaming salió perfecto.</p><div class="t3d-card__author"><span class="t3d-card__avatar">RE</span><div><strong class="t3d-card__name">Roberto Espinoza</strong><span class="t3d-card__role">Director de Comunicaciones, Fundación Progreso</span></div></div></div>
+          <div class="t3d-card"><div class="t3d-card__stars" aria-hidden="true">★★★★★</div><p class="t3d-card__quote">Profesionalismo total. La pantalla LED y la iluminación dejaron a todos los invitados sin palabras.</p><div class="t3d-card__author"><span class="t3d-card__avatar">CM</span><div><strong class="t3d-card__name">Carlos Méndez</strong><span class="t3d-card__role">Gerente General, Grupo Vértice</span></div></div></div>
+          <div class="t3d-card"><div class="t3d-card__stars" aria-hidden="true">★★★★★</div><p class="t3d-card__quote">El montaje de escenario fue espectacular. Lo armaron todo en tiempo récord y el resultado superó todas las expectativas.</p><div class="t3d-card__author"><span class="t3d-card__avatar">AV</span><div><strong class="t3d-card__name">Andrés Villanueva</strong><span class="t3d-card__role">Coordinador de Eventos, Cámara de Comercio Regional</span></div></div></div>
+          <div class="t3d-card t3d-clone" aria-hidden="true"><div class="t3d-card__stars" aria-hidden="true">★★★★★</div><p class="t3d-card__quote">Trabajar con SDC es trabajar en calma. Saben exactamente qué hacer en cada momento y tienen respuesta para todo. El streaming salió perfecto.</p><div class="t3d-card__author"><span class="t3d-card__avatar">RE</span><div><strong class="t3d-card__name">Roberto Espinoza</strong><span class="t3d-card__role">Director de Comunicaciones, Fundación Progreso</span></div></div></div>
+          <div class="t3d-card t3d-clone" aria-hidden="true"><div class="t3d-card__stars" aria-hidden="true">★★★★★</div><p class="t3d-card__quote">Profesionalismo total. La pantalla LED y la iluminación dejaron a todos los invitados sin palabras.</p><div class="t3d-card__author"><span class="t3d-card__avatar">CM</span><div><strong class="t3d-card__name">Carlos Méndez</strong><span class="t3d-card__role">Gerente General, Grupo Vértice</span></div></div></div>
+          <div class="t3d-card t3d-clone" aria-hidden="true"><div class="t3d-card__stars" aria-hidden="true">★★★★★</div><p class="t3d-card__quote">El montaje de escenario fue espectacular. Lo armaron todo en tiempo récord y el resultado superó todas las expectativas.</p><div class="t3d-card__author"><span class="t3d-card__avatar">AV</span><div><strong class="t3d-card__name">Andrés Villanueva</strong><span class="t3d-card__role">Coordinador de Eventos, Cámara de Comercio Regional</span></div></div></div>
+        </div>
+
+      </div><!-- /t3d-stage -->
+      <div class="t3d-fade t3d-fade--top" aria-hidden="true"></div>
+      <div class="t3d-fade t3d-fade--bottom" aria-hidden="true"></div>
+      <div class="t3d-fade t3d-fade--left" aria-hidden="true"></div>
+      <div class="t3d-fade t3d-fade--right" aria-hidden="true"></div>
+    </div><!-- /t3d-wrap -->
+  </section>
+
+  <!-- ============ CONTACTO ============ -->
+  <section class="section section--dark" id="contacto">
+    <div class="contact__scan" aria-hidden="true"></div>
+    <div class="container contact">
+      <div class="contact__intro">
+        <p class="eyebrow reveal">Contacto</p>
+        <h2 class="reveal" style="--d:.06s">Hagamos realidad<br/>tu próximo gran evento</h2>
+        <p class="section__sub reveal" style="--d:.12s">Cuéntanos tu idea y te enviamos una propuesta a la medida.</p>
+        <ul class="contact__info reveal" style="--d:.18s">
+          <li>
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 6h16v12H4zM4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+            <a href="mailto:gerencia@sdcproducciones.cl">gerencia@sdcproducciones.cl</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 2.1 2h3a2 2 0 0 1 2 1.7l.6 2.6a2 2 0 0 1-.5 1.9L6.1 9.4a16 16 0 0 0 6 6l1.2-1.1a2 2 0 0 1 1.9-.5l2.6.6a2 2 0 0 1 1.7 2z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+            <a href="https://wa.me/56944758260" target="_blank" rel="noopener">WhatsApp directo</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg>
+            <span>Av. Nueva Providencia 1363, of. 1102<br/>Providencia, Santiago</span>
+          </li>
+        </ul>
+      </div>
+
+      <form class="form reveal" id="contactForm" style="--d:.1s" novalidate>
+        <span class="form-corner-tr" aria-hidden="true"></span>
+        <span class="form-corner-bl" aria-hidden="true"></span>
+        <div class="form__row">
+          <div class="field">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" required autocomplete="given-name" />
+          </div>
+          <div class="field">
+            <label for="apellido">Apellido</label>
+            <input type="text" id="apellido" name="apellido" required autocomplete="family-name" />
+          </div>
+        </div>
+        <div class="field">
+          <label for="telefono">Teléfono / WhatsApp</label>
+          <input type="tel" id="telefono" name="telefono" required autocomplete="tel" inputmode="tel" />
+        </div>
+        <div class="field">
+          <label for="servicio">Servicio de interés</label>
+          <select id="servicio" name="servicio" required>
+            <option value="" disabled selected>Selecciona un servicio</option>
+            <option>Producción de eventos</option>
+            <option>Escenarios y montaje</option>
+            <optgroup label="Pantallas LED">
+              <option>Pantallas LED</option>
+              <option>Pendones LED</option>
+              <option>Pendones táctil</option>
+            </optgroup>
+            <option>Iluminación profesional</option>
+            <option>Sonido profesional</option>
+            <option>CCTV y seguridad</option>
+            <option>Streaming</option>
+            <option>Urgencias 24/7</option>
+            <option>Otro / Asesoría</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+        </div>
+        <div class="form__actions">
+          <button type="submit" class="btn btn--primary btn--block">Enviar por correo</button>
+          <a href="#" id="waSend" class="btn btn--wa btn--block">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6a9 9 0 0 1-3.4-3c-.3-.4-.8-1.1-.8-2s.5-1.4.7-1.6a.7.7 0 0 1 .5-.2h.4c.2 0 .3 0 .5.4l.6 1.4c.1.1.1.3 0 .5l-.3.4-.2.3c-.1.1-.2.3 0 .5a7 7 0 0 0 2.8 2.4c.3.1.4.1.6-.1l.6-.8c.2-.2.3-.2.5-.1l1.4.7c.2.1.4.2.4.3.1.1.1.5-.1 1z" fill="currentColor"/></svg>
+            Enviar por WhatsApp
+          </a>
+        </div>
+        <p class="form__note" id="formNote" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<!-- LIGHTBOX VIDEO TESTIMONIOS -->
+<div class="video-lightbox" id="videoLightbox" aria-hidden="true">
+  <div class="video-lightbox__backdrop" data-close></div>
+  <div class="video-lightbox__content">
+    <button type="button" class="video-lightbox__close" data-close aria-label="Cerrar video">✕</button>
+    <video id="videoLightboxPlayer" controls playsinline></video>
+  </div>
+</div>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer__grid">
+    <div class="footer__brand">
+      <img src="/assets/img/logo2.png" alt="SDC Producciones" width="170" height="54" />
+      <p>Resolvemos desafíos. Creamos soluciones. Transformamos ideas en experiencias memorables.</p>
+    </div>
+    <nav class="footer__col" aria-label="Navegación del pie">
+      <h4>Navegación</h4>
+      <a href="#hero">Inicio</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#testimonios">Testimonios</a>
+    </nav>
+    <nav class="footer__col" aria-label="Servicios">
+      <h4>Servicios</h4>
+      <a href="/servicios/produccion-de-eventos.html">Producción de eventos</a>
+      <a href="/servicios/pantallas-led.html">Pantallas LED</a>
+      <a href="/servicios/iluminacion-profesional.html">Iluminación</a>
+    </nav>
+    <div class="footer__col">
+      <h4>Contacto</h4>
+      <a href="mailto:gerencia@sdcproducciones.cl">gerencia@sdcproducciones.cl</a>
+      <a href="https://wa.me/56944758260" target="_blank" rel="noopener">WhatsApp</a>
+      <div class="footer__social">
+        <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg>
+        </a>
+        <a href="https://facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M14 9h3V6h-3a4 4 0 0 0-4 4v2H7v3h3v6h3v-6h3l1-3h-4v-2a1 1 0 0 1 1-1z" fill="currentColor"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="container footer__bottom">
+    <p>© <span id="year"></span> SDC Producciones. Todos los derechos reservados.</p>
+    <p>Hecho con precisión para tu marca.</p>
+  </div>
+</footer>
+
+<!-- ============ WHATSAPP FLOTANTE ============ -->
+<a href="https://wa.me/56944758260?text=Hola%20SDC%20Producciones%2C%20quiero%20cotizar%20un%20evento" class="wa-float" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+  <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6a9 9 0 0 1-3.4-3c-.3-.4-.8-1.1-.8-2s.5-1.4.7-1.6a.7.7 0 0 1 .5-.2h.4c.2 0 .3 0 .5.4l.6 1.4c.1.1.1.3 0 .5l-.3.4-.2.3c-.1.1-.2.3 0 .5a7 7 0 0 0 2.8 2.4c.3.1.4.1.6-.1l.6-.8c.2-.2.3-.2.5-.1l1.4.7c.2.1.4.2.4.3.1.1.1.5-.1 1z" fill="currentColor"/></svg>
+</a>
+
+<script src="/js/main.js" defer></script>
+<script>
+  (function () {
+    var lightbox = document.getElementById('videoLightbox');
+    var player = document.getElementById('videoLightboxPlayer');
+    if (!lightbox || !player) return;
+
+    function openLightbox(src) {
+      player.src = src;
+      lightbox.classList.add('is-open');
+      lightbox.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+      player.play().catch(function () {});
+    }
+
+    function closeLightbox() {
+      lightbox.classList.remove('is-open');
+      lightbox.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+      player.pause();
+      player.removeAttribute('src');
+      player.load();
+    }
+
+    document.querySelectorAll('[data-video-src]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        openLightbox(btn.getAttribute('data-video-src'));
+      });
+    });
+
+    lightbox.querySelectorAll('[data-close]').forEach(function (el) {
+      el.addEventListener('click', closeLightbox);
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && lightbox.classList.contains('is-open')) closeLightbox();
+    });
+  })();
+</script>
+</body>
+</html>
