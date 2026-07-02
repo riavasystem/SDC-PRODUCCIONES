@@ -234,6 +234,12 @@
         img:   '/assets/servicios/cctv-y-seguridad/foto-01.webp',
         slug:  'cctv-y-seguridad'
       },
+      {
+        title: 'Streaming', meta: 'Transmisión · Full HD · Multicámara',
+        desc:  'Transmisión en vivo en alta definición con múltiples cámaras, realización en directo y cobertura a YouTube, Facebook, Zoom y más.',
+        img:   '/assets/servicios/streaming/foto-01.webp',
+        slug:  'streaming'
+      },
     ];
 
     const COUNT   = SERVICES.length;
