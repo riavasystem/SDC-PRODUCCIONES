@@ -35,15 +35,14 @@
     $$('a', menu).forEach((a) => a.addEventListener('click', () => toggleMenu(false)));
   }
 
-  /* ---------- Hero: cargar video solo en pantallas grandes (perf/mobile) ---------- */
+  /* ---------- Hero: cargar video en todos los dispositivos ---------- */
   const video = $('#heroVideo');
-  if (video && window.matchMedia('(min-width: 761px)').matches && !reduceMotion) {
-    // preload="none" -> forzamos carga diferida tras el primer pintado
+  if (video && !reduceMotion) {
     requestAnimationFrame(() => {
       video.load();
       video.addEventListener('canplay', () => {
         video.classList.add('is-ready');
-        video.play().catch(() => {}); // autoplay bloqueado -> queda el poster
+        video.play().catch(() => {});
       }, { once: true });
     });
   }
