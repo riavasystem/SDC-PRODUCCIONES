@@ -679,10 +679,6 @@ h1,h2,h3,h4{ font-family:var(--font-head); font-weight:700; line-height:1.12; le
   }
 }
 
-/* Pausa video / usa imagen en pantallas pequeñas para performance se gestiona en JS */
-@media (max-width:760px){
-  .hero__video{ display:none }   /* mobile: solo poster -> mejor LCP y batería */
-}
 
 /* =========================================================
    PÁGINAS DE SERVICIO — /servicios/{slug}.html
