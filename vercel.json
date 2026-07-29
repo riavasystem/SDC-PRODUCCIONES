@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/servicios/transmision-en-vivo.html",
+      "destination": "/servicios/streaming.html",
+      "permanent": true
+    }
+  ]
+}

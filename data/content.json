@@ -30,7 +30,7 @@
     { "title": "Pantallas LED", "description": "Pantallas gigantes de alta resolución para impacto visual total en interiores y exteriores.", "icon": "screen", "slug": "pantallas-led" },
     { "title": "Iluminación profesional", "description": "Diseño de iluminación cinematográfica, robótica y ambiental que transforma cualquier espacio.", "icon": "light", "slug": "iluminacion" },
     { "title": "Sonido profesional", "description": "Sistemas de audio line-array de alta fidelidad con cobertura precisa para cada recinto.", "icon": "sound", "slug": "sonido" },
-    { "title": "Transmisión en vivo", "description": "Streaming multicámara y producción broadcast para llegar a audiencias presenciales e híbridas.", "icon": "stream", "slug": "transmision-en-vivo" }
+    { "title": "Streaming", "description": "Transmisión en vivo en Full HD con múltiples cámaras y realización en directo para audiencias presenciales e híbridas.", "icon": "stream", "slug": "streaming" }
   ],
   "differentiators": [
     { "title": "Llave en mano", "description": "Un solo equipo responsable de absolutamente todo el evento." },
