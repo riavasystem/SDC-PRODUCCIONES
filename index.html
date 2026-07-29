@@ -343,7 +343,29 @@
   <!-- ============ INVITACIÓN REDES ============ -->
   <section class="section social-invite" aria-label="Síguenos en redes sociales">
     <div class="container social-invite__inner">
-      <p class="social-invite__text reveal">Te invitamos a conocer nuestros proyectos, galería y experiencias en nuestras redes sociales</p>
+      <p class="social-invite__text reveal">
+        Encuéntranos en todas nuestras
+        <span class="rotator" id="socialRotator" aria-live="polite">
+          <span class="rotator__item is-active" data-network="linkedin">
+            <svg viewBox="0 0 24 24" width="0.85em" height="0.85em" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4V8h4v1.5A6 6 0 0 1 16 8z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>
+            </svg>
+            LinkedIn
+          </span>
+          <span class="rotator__item" data-network="instagram">
+            <svg viewBox="0 0 24 24" width="0.85em" height="0.85em" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+            </svg>
+            Instagram
+          </span>
+          <span class="rotator__item" data-network="facebook">
+            <svg viewBox="0 0 24 24" width="0.85em" height="0.85em" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+            </svg>
+            Facebook
+          </span>
+        </span>
+      </p>
       <div class="social-invite__icons reveal">
         <a href="https://www.instagram.com/sdcproduccioneschile/" target="_blank" rel="noopener" class="social-invite__icon social-invite__icon--instagram" aria-label="Instagram SDC Producciones">
           <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -752,6 +774,39 @@
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape' && lightbox.classList.contains('is-open')) closeLightbox();
     });
+  })();
+
+  // Rotador "LinkedIn / Instagram / Facebook"
+  (function () {
+    var rotator = document.getElementById('socialRotator');
+    if (!rotator) return;
+    var items = Array.prototype.slice.call(rotator.querySelectorAll('.rotator__item'));
+    if (items.length < 2) return;
+
+    var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var index = 0;
+
+    if (reduceMotion) return; // deja fijo el primer ítem (LinkedIn)
+
+    setInterval(function () {
+      var current = items[index];
+      var nextIndex = (index + 1) % items.length;
+      var next = items[nextIndex];
+
+      current.classList.add('is-leaving');
+      current.classList.remove('is-active');
+
+      next.classList.remove('is-leaving');
+      // fuerza reflow para que la transición de entrada se reproduzca
+      void next.offsetWidth;
+      next.classList.add('is-active');
+
+      setTimeout(function () {
+        current.classList.remove('is-leaving');
+      }, 500);
+
+      index = nextIndex;
+    }, 2200);
   })();
 </script>
 </body>
