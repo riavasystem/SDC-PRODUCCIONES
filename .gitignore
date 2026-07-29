@@ -11,3 +11,5 @@
 
 # Builds para subir a cPanel
 build/
+.vercel
+.env*

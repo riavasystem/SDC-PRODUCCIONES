@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.sdcproducciones.com/sitemap.xml
+Sitemap: https://www.sdcproducciones.cl/sitemap.xml
