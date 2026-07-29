@@ -7,3 +7,7 @@ CLAUDE.md
 # Fuentes originales sin optimizar (backup, no se sirven en el sitio)
 assets/servicios/iluminacion-profesional/iluminacion.png
 assets/servicios/sonido-profesional/sonido.png
+
+# Copias de logos en la raíz sin usar (la web usa assets/img/logo*.png)
+/logo1.png
+/logo2.png
