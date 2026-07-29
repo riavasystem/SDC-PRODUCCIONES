@@ -484,6 +484,54 @@ h1,h2,h3,h4{ font-family:var(--font-head); font-weight:700; line-height:1.12; le
   .social-invite__icon{ width:52px; height:52px }
 }
 
+/* ---- marcos de iPhone con video ---- */
+.social-showcase{
+  display:flex; justify-content:center; align-items:flex-end;
+  gap:28px; margin-top:12px; flex-wrap:wrap;
+}
+.iphone{
+  position:relative;
+  width:180px; aspect-ratio:9/19.5;
+  background:#0B0B0F;
+  border-radius:34px;
+  padding:10px;
+  box-shadow:
+    0 0 0 2px rgba(255,255,255,.06) inset,
+    0 24px 50px -18px rgba(11,11,15,.45);
+  transition:transform .4s var(--ease), box-shadow .4s var(--ease);
+}
+.iphone:nth-child(2){ transform:translateY(-14px) }
+.iphone:hover{ transform:translateY(-10px) scale(1.03) }
+.iphone:nth-child(2):hover{ transform:translateY(-24px) scale(1.03) }
+
+.iphone__video{
+  width:100%; height:100%; object-fit:cover; display:block;
+  border-radius:24px; background:#000;
+}
+.iphone__notch{
+  position:absolute; top:10px; left:50%; transform:translateX(-50%);
+  width:60px; height:18px; background:#0B0B0F; border-radius:0 0 14px 14px; z-index:2;
+}
+.iphone__badge{
+  position:absolute; top:20px; right:20px; z-index:2;
+  width:28px; height:28px; border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+  color:#fff; box-shadow:0 6px 16px -6px rgba(0,0,0,.5);
+}
+.iphone--instagram .iphone__badge{ background:radial-gradient(circle at 30% 110%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%) }
+.iphone--facebook .iphone__badge{ background:#1877F2 }
+.iphone--linkedin .iphone__badge{ background:#0A66C2 }
+
+@media(max-width:760px){
+  .social-showcase{ gap:16px }
+  .iphone{ width:140px }
+  .iphone:nth-child(2){ transform:translateY(-8px) }
+}
+@media(max-width:600px){
+  .social-showcase{ flex-wrap:nowrap; overflow-x:auto; justify-content:flex-start; padding:0 4px 8px; scroll-snap-type:x proximity }
+  .iphone{ flex:0 0 auto; scroll-snap-align:center }
+}
+
 /* =========================================================
    SÍGUENOS
    ========================================================= */
