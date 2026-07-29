@@ -568,8 +568,17 @@ h1,h2,h3,h4{ font-family:var(--font-head); font-weight:700; line-height:1.12; le
   .iphone:nth-child(2){ transform:translateY(-8px) }
 }
 @media(max-width:600px){
-  .social-showcase{ flex-wrap:nowrap; overflow-x:auto; justify-content:flex-start; padding:0 4px 8px; scroll-snap-type:x proximity }
-  .iphone{ flex:0 0 auto; scroll-snap-align:center }
+  .social-showcase{
+    flex-direction:column;
+    align-items:center;
+    flex-wrap:nowrap;
+    gap:24px;
+    padding:0;
+  }
+  .iphone{ width:min(220px,62vw); flex:0 0 auto }
+  .iphone:nth-child(2),
+  .iphone:nth-child(2):hover{ transform:none }
+  .iphone:hover{ transform:scale(1.03) }
 }
 
 /* =========================================================
