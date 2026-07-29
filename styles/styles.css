@@ -433,22 +433,55 @@ h1,h2,h3,h4{ font-family:var(--font-head); font-weight:700; line-height:1.12; le
 /* =========================================================
    INVITACIÓN REDES (bajo Marcas que confían)
    ========================================================= */
-.social-invite{ padding-top:0 }
-.social-invite__inner{ display:flex; flex-direction:column; align-items:center; text-align:center; gap:24px }
+.social-invite{ padding:12px 0 44px }
+.social-invite__inner{ display:flex; flex-direction:column; align-items:center; text-align:center; gap:34px }
 .social-invite__text{ font-family:var(--font-head); font-size:clamp(1.1rem,2.2vw,1.5rem); font-weight:600; color:var(--text); max-width:640px; margin:0 }
-.social-invite__icons{ display:flex; gap:18px }
+.social-invite__icons{ display:flex; gap:26px }
+
 .social-invite__icon{
+  --brand: var(--red);
+  position:relative;
   display:flex; align-items:center; justify-content:center;
-  width:56px; height:56px; border-radius:50%;
-  border:1px solid var(--line); color:var(--muted);
-  transition:transform .3s var(--ease), box-shadow .3s var(--ease), color .3s, border-color .3s, background .3s;
+  width:60px; height:60px; border-radius:50%;
+  color:#fff; isolation:isolate;
+  animation:socialFloat 3.6s ease-in-out infinite;
+  transition:transform .35s var(--ease), box-shadow .35s var(--ease);
 }
-.social-invite__icon:hover{ transform:translateY(-4px) scale(1.06); color:#fff; border-color:transparent }
-.social-invite__icon--instagram:hover{ background:radial-gradient(circle at 30% 110%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%); box-shadow:0 14px 30px -12px rgba(214,36,159,.55) }
-.social-invite__icon--facebook:hover{ background:#1877F2; box-shadow:0 14px 30px -12px rgba(24,119,242,.55) }
-.social-invite__icon--linkedin:hover{ background:#0A66C2; box-shadow:0 14px 30px -12px rgba(10,102,194,.55) }
+.social-invite__icon:nth-child(2){ animation-delay:.4s }
+.social-invite__icon:nth-child(3){ animation-delay:.8s }
+
+/* halo giratorio, oculto hasta el hover */
+.social-invite__icon::before{
+  content:''; position:absolute; inset:-5px; border-radius:50%; z-index:-1;
+  background:conic-gradient(from 0deg, var(--brand), transparent 30%, var(--brand) 60%, transparent 90%, var(--brand));
+  opacity:0; transform:scale(.7); transition:opacity .35s, transform .35s;
+  animation:socialSpin 2.4s linear infinite;
+}
+
+.social-invite__icon--instagram{ --brand:#d6249f; background:radial-gradient(circle at 30% 110%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%); box-shadow:0 10px 24px -12px rgba(214,36,159,.55) }
+.social-invite__icon--facebook{ --brand:#1877F2; background:#1877F2; box-shadow:0 10px 24px -12px rgba(24,119,242,.55) }
+.social-invite__icon--linkedin{ --brand:#0A66C2; background:#0A66C2; box-shadow:0 10px 24px -12px rgba(10,102,194,.55) }
+
+.social-invite__icon:hover{
+  transform:translateY(-8px) scale(1.14) rotate(-6deg);
+  box-shadow:0 22px 40px -14px var(--brand);
+  animation-play-state:paused;
+}
+.social-invite__icon:hover::before{ opacity:.55; transform:scale(1) }
+
+@keyframes socialFloat{
+  0%,100%{ transform:translateY(0) }
+  50%{ transform:translateY(-9px) }
+}
+@keyframes socialSpin{
+  to{ transform:rotate(360deg) scale(1) }
+}
+@media (prefers-reduced-motion:reduce){
+  .social-invite__icon{ animation:none }
+  .social-invite__icon::before{ animation:none }
+}
 @media(max-width:600px){
-  .social-invite__icon{ width:50px; height:50px }
+  .social-invite__icon{ width:52px; height:52px }
 }
 
 /* =========================================================
