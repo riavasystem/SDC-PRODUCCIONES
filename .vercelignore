@@ -3,3 +3,7 @@ build/
 CLAUDE.md
 .DS_Store
 **/.DS_Store
+
+# Fuentes originales sin optimizar (backup, no se sirven en el sitio)
+assets/servicios/iluminacion-profesional/iluminacion.png
+assets/servicios/sonido-profesional/sonido.png
